@@ -25,15 +25,16 @@ My inspirations are
 [Keksuccino](https://modrinth.com/user/Keksuccino) <sub>⃖ ᵒᵐᵍ ᵗʰⁱˢ ᵍᵘʸ ᵃˡˢᵒ ʰᵃˢ "ᴷᵉᵏˢ" ⁱⁿ ʰⁱˢ ⁿᵃᵐᵉ &#x02003; ˢᵒ ᶜᵒᵒˡ</sub><br>
 **Big <kbd>W</kbd> to them**
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Keks-Creeper/Keks-Creeper/main/shitass.gif" width="300" alt="Funny GIF">
-</p>
-
 ### What I'm working on
-- <img src="rtc.png" style="width: 20px"> [WebRTC](https://github.com/Keks-Creeper/webrtc) GitHub repo, because these modrinth shitasses still haven't approved my Mod after 2 Months  
-- Player Storage *(not yet released)*
-- QwMod *(not yet released)*
-- Crack *Not actual Crack. I choosed this as the Mod name, while I had a funny day*
+- <img src="cl9ud.png" style="width: 20px"> Player Storage *(not yet released)*
+- <img src="qw.png" style="width: 20px"> QwMod *(not yet released)*
+- <img src="crack.png" style="width: 20px"> Crack *(Not actual Crack, I had a funny day & choose this as the name)*
+- <img src="rtc.png" style="width: 20px"> [WebRTC](https://github.com/Keks-Creeper/webrtc) 
+  GitHub repo, because these modrinth shitasses still haven't approved my Mod after 2 Months<!--bruh-->
+
+  <img src="shitass.gif" width="200">
+
+
 
 ### Check this out
-- [Troll Mobs](https://modrinth.com/resourcepack/troll-mobs)
+- <img src="troll.webp" style="width: 20px"> [Troll Mobs](https://modrinth.com/resourcepack/troll-mobs)
